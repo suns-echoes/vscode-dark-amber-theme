@@ -1,0 +1,44 @@
+{
+  "name": "dark-amber-theme",
+  "displayName": "Dark Amber (No-Blue)",
+  "description": "Warm, completely blue-free dark themes in three flavors — amber, red-orange ember, and a deep near-black ember. Designed for low blue-light sensitivity and CDHR1 macular dystrophy: every color keeps blue at zero, and syntax roles are separated by luminance, not just hue.",
+  "version": "1.0.0",
+  "publisher": "aneta",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "amber",
+    "ember",
+    "red orange",
+    "no blue",
+    "accessibility",
+    "low vision",
+    "macular dystrophy"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dark Amber (No-Blue)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark-amber-color-theme.json"
+      },
+      {
+        "label": "Dark Ember (No-Blue)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark-ember-color-theme.json"
+      },
+      {
+        "label": "Dark Ember Deep (No-Blue)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark-ember-deep-color-theme.json"
+      }
+    ]
+  }
+}
